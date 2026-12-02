@@ -1,0 +1,4 @@
+- Dùng lệnh read của spark đi kèm sẽ là 2 hàm là format() để lấy loại  và load() là vị trí file -> trả về 1 dataframe
+- `df  = spark.read.format("parquet").load("/Volume/...") `
+- Để thực sự ghi DataFrame đó xuống và tạo/ghi đè Unity Catalog Table
+- `df.write.mode("overwrite").saveAsTable(f"{my_catalog}.đường dẫn")` -> Phần mode tự nghiên cứu

@@ -1,0 +1,21 @@
+{
+  "smart-second-brain:new-chat": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": " "
+    }
+  ],
+  "terminal:close-terminal": [],
+  "terminal:find-in-terminal": [],
+  "global-search:open": [],
+  "terminal:open-terminal.default.current": [
+    {
+      "modifiers": [
+        "Mod"
+      ],
+      "key": "`"
+    }
+  ]
+}

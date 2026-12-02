@@ -1,0 +1,297 @@
+{
+  "main": {
+    "id": "128fa79659eeade2",
+    "type": "split",
+    "children": [
+      {
+        "id": "4a9a02b93d2a80de",
+        "type": "split",
+        "children": [
+          {
+            "id": "1999591a0a6a9c11",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "10828ea11bb8705e",
+                "type": "leaf",
+                "state": {
+                  "type": "markdown",
+                  "state": {
+                    "file": "Volume.md",
+                    "mode": "source",
+                    "source": false
+                  },
+                  "icon": "lucide-file",
+                  "title": "Volume"
+                }
+              }
+            ]
+          },
+          {
+            "id": "33963cf53ea1845f",
+            "type": "tabs",
+            "children": [
+              {
+                "id": "778bb72881e1943b",
+                "type": "leaf",
+                "pinned": true,
+                "state": {
+                  "type": "terminal:terminal",
+                  "state": {
+                    "terminal:terminal": {
+                      "cwd": "D:\\DE\\",
+                      "focus": false,
+                      "profile": {
+                        "args": [],
+                        "environment": [],
+                        "executable": "C:\\Windows\\System32\\cmd.exe",
+                        "followTheme": true,
+                        "name": "",
+                        "platforms": {
+                          "win32": true
+                        },
+                        "pythonExecutable": "",
+                        "restoreHistory": false,
+                        "rightClickAction": "copyPaste",
+                        "successExitCodes": [
+                          "0",
+                          "SIGINT",
+                          "SIGTERM"
+                        ],
+                        "terminalOptions": {
+                          "documentOverride": null
+                        },
+                        "type": "integrated",
+                        "win32Backend": "conpty"
+                      },
+                      "profileSourceId": "win32IntegratedDefault",
+                      "serial": null,
+                      "userTitle": ""
+                    }
+                  },
+                  "pinned": true,
+                  "icon": "terminal:tab-bezel",
+                  "title": "cmd"
+                }
+              }
+            ]
+          }
+        ],
+        "direction": "horizontal"
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "f74367ede067f6a7",
+    "type": "split",
+    "children": [
+      {
+        "id": "ff536ddd954df3d3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "f4b86af0b8e073d2",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Files"
+            }
+          },
+          {
+            "id": "f04e9a4465dac320",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Search"
+            }
+          },
+          {
+            "id": "738df62aac2517e4",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-bookmark",
+              "title": "Bookmarks"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 227.90000915527344
+  },
+  "right": {
+    "id": "4e3b08566a14cc30",
+    "type": "split",
+    "children": [
+      {
+        "id": "5fc47e4f58e129a7",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "b10974cf7ed8442f",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "Surrogate Key (SK).md",
+                "collapseAll": true,
+                "extraContext": true,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "aa084db75b08f23c",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "Lakeflow Connect.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "73675ce58580aa47",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "626e91a0fc229eae",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "d73fe35a682732db",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "Surrogate Key (SK).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
+          },
+          {
+            "id": "c91c94ad88d54e44",
+            "type": "leaf",
+            "state": {
+              "type": "copilot-agent-chat-view",
+              "state": {},
+              "icon": "lucide-ghost",
+              "title": "copilot-agent-chat-view"
+            }
+          }
+        ],
+        "currentTab": 1
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300,
+    "collapsed": true
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false,
+      "bases:Create new base": false,
+      "terminal:Open terminal": false
+    }
+  },
+  "active": "778bb72881e1943b",
+  "lastOpenFiles": [
+    "Volume.md",
+    "Untitled",
+    "Untitled.md",
+    "Lakeflow.md",
+    "Surrogate Key (SK).md",
+    "Execution Plan.md",
+    "Declarative.md",
+    "COPY INTO.md",
+    "Procedural.md",
+    "Dimension Table.md",
+    "Fact Measure.md",
+    "Fact Table.md",
+    "Lakeflow Connect.md",
+    "Slowly Changing Dimensions.md",
+    "Spark Ingestion Code.md",
+    "Ingestion Type (databrick).md",
+    "ADLS.md",
+    "_rescued_data.md",
+    "_metadata.md",
+    "CTAS and read_files().md",
+    "Agents/Memories/User.md",
+    "Chats/New Chat (failed) (2).chat",
+    "Chats/New Chat (failed).chat",
+    "Agents/New Agent 2/AGENT.md",
+    "Agents/New Agent 2",
+    "Agents/New Agent/AGENT.md",
+    "Agents/New Agent",
+    "Chats",
+    "Agents/Memories",
+    "Agents/Chatgpteo/AGENT.md",
+    "Agents/Chatgpteo",
+    "Agents/Skills/canvas/SKILL.md",
+    "Agents/Skills/canvas",
+    "Agents/Skills/bases/SKILL.md",
+    "Agents/Skills/bases"
+  ]
+}

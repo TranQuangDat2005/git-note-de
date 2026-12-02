@@ -1,0 +1,2 @@
+- Viết tắt của Azure Data Lake Storage
+- Là nơi lưu dữ liệu thật sự
