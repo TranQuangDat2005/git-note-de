@@ -1,0 +1,4 @@
+- View là kết quả của query được viết sẵn, mỗi khi select view thì nó sẽ execute query đó đồng thời thực hiện thêm các condition nếu có -> có thể coi là virtual table 
+- Nhưng Materialized  view khác với view ở chỗ nó là physical table -> cần thêm không gian bộ nhớ để lưu trữ data là kết quả của query -> mỗi lần truy vấn trả về ngay lập tức không cần thông qua query plan và query execution
+- Table gốc thay đổi dữ liệu thì Materialized View sẽ có dữ liệu cũ -> invalid
+- Phù hợp khi vấn đề time quan trọng hơn speace, việc dữ liệu có thể có sai số trong 1 khoảng thời gian
