@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "type": "file",
+      "ctime": 1796626344086,
+      "path": "00 - HOME/Home Page.md",
+      "title": "Data Engineering"
+    },
+    {
+      "type": "file",
+      "ctime": 1796627161730,
+      "path": "01 - PROJECTS/Olist AWS E2E/Olist AWS E2E.md",
+      "title": "Olist AWS E2E"
+    },
+    {
+      "type": "file",
+      "ctime": 1796626344086,
+      "path": "02 - AREAS/Data Engineering/Data Engineering.md",
+      "title": "Bản đồ kiến thức DE"
+    },
+    {
+      "type": "file",
+      "ctime": 1796626344086,
+      "path": "01 - PROJECTS/DE Projects.md",
+      "title": "Dự án DE"
+    }
+  ]
+}

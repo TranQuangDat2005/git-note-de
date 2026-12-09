@@ -1,0 +1,4 @@
+- Dưới đây là 3 thuật toán join dưới dạng vật lý để thể cách thực tế mà join hoạt động;
+	- Nested Loop Join: thực hiện so sánh tất cả row trên 2 table, so sánh từng dòng, dòng nào đạt điều kiện join thì trả về rồi tiếp tục duyệt dòng dưới để so sánh, khá giống với 2 vòng for lồng nhau để so sánh, đơn giản nhưng tốn kém về hiệu năng
+	- Hash Join: build hash table từ bảng nhỏ bằng join key, sau đó scan bảng lớn và dùng join key để probe (tra cứu) vào hash table nhằm tìm các row matching. Tốc độ truy xuất với hash table là O(1) nhưng mất thời gian cho việc hash FK
+	- Sort merge Join: giống nested loop nhưng sẽ sort các bảng dựa trên FK trước và join để lấy lợi thế của ordering

@@ -1,0 +1,4 @@
+- Là cấu trúc dữ liệu 2 chiều (2D)
+- Như 1 table trong excel hay cơ sở dữ liệu
+- `pd.DataFrame(data, index, columns, dtype, copy)`
+- copy có 3 giá trị là None (tự quyết), True (tạo bản sao), false (cố gắng dùng chung dữ liệu gốc để tiết kiệm bộ nhớ) 

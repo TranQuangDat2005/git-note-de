@@ -1,0 +1,37 @@
+{
+  "settings": {
+    "migrated": 6,
+    "iconPacksPath": ".obsidian/icons",
+    "fontSize": 16,
+    "emojiStyle": "native",
+    "iconColor": null,
+    "recentlyUsedIcons": [],
+    "recentlyUsedIconsSize": 5,
+    "rules": [],
+    "extraMargin": {
+      "top": 0,
+      "right": 4,
+      "bottom": 0,
+      "left": 0
+    },
+    "iconInTabsEnabled": true,
+    "iconInTitleEnabled": false,
+    "iconInTitlePosition": "inline",
+    "iconInFrontmatterEnabled": true,
+    "iconInFrontmatterFieldName": "icon",
+    "iconColorInFrontmatterFieldName": "iconColor",
+    "iconsBackgroundCheckEnabled": false,
+    "iconsInNotesEnabled": true,
+    "iconsInLinksEnabled": true,
+    "iconIdentifier": ":",
+    "lucideIconPackType": "native",
+    "debugMode": false
+  },
+  "Data Engineering/00 - HOME": "LiHome",
+  "Data Engineering/01 - PROJECTS": "LiSquareCode",
+  "Data Engineering/02 - AREAS": "LiBookText",
+  "Data Engineering/03 - RESOURCES": "LiNotebookTabs",
+  "Data Engineering/99 - META": "LiGitPullRequestDraft",
+  "Data Engineering/06 - DAILY TO YEAR": "LiCalendarDays",
+  "Data Engineering/07 - ARCHIVES": "LiArchive"
+}

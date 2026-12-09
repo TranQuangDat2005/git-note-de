@@ -1,0 +1,1 @@
+- là phương pháp xử lý dữ liệu bằng cách chia dữ liệu

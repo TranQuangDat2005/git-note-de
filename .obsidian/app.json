@@ -1,0 +1,10 @@
+{
+  "newFileLocation": "current",
+  "alwaysUpdateLinks": true,
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "attachmentFolderPath": "Data Engineering/99 - META/Attachments",
+  "userIgnoreFilters": [
+    "_sources/"
+  ]
+}

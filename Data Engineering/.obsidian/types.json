@@ -1,0 +1,17 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "date": "date",
+    "date_started": "date",
+    "date_finished": "date",
+    "project_name": "text",
+    "status": "text",
+    "list": "multitext",
+    "mood": "text",
+    "current_phase": "number",
+    "phase": "number",
+    "source_section": "number"
+  }
+}

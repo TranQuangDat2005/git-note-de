@@ -1,0 +1,1 @@
+- là một repository (kho dữ liệu) được tối ưu cho việc phân tích dữ liệu (data analysis), không phải cho xử lý giao dịch hằng ngày.

@@ -1,0 +1,1 @@
+- Là cơ chế tự động "mở rộng" dữ liệu có kích thước nhỏ hơn để thực hiện phép toán với dữ liệu có kích thước lớn hơn mà không cần lặp (for)
